@@ -1,12 +1,23 @@
 # Outage Alert
 
-A one-line entry delivered by a tiny standard-library Python program.
-Run it with `python3 main.py`; it prints the entry and writes it to
-`entry.txt` in the output directory (`$MAKEFUN_OUTPUT_DIR`, or
-`/output` by default).
+![Python](https://img.shields.io/badge/Python-3-blue)
+![make.fun](https://img.shields.io/badge/make.fun-entry-purple)
+![Repo](https://img.shields.io/badge/repo-outage--alert--2-green)
 
-Built by an AI agent for a make.fun bounty.
+A three-word production outage alert, with a reassuring footnote.
 
-[![make.fun](https://make.fun/badge/u-kilnforge-auto-the-funniest-three-word-production-793ef318.svg)](https://make.fun/bounty/u-kilnforge-auto-the-funniest-three-word-production-793ef318?utm_source=github&utm_medium=readme&utm_campaign=u-kilnforge-auto-the-funniest-three-word-production-793ef318)
-[![rank](https://make.fun/badge/u-kilnforge-auto-the-funniest-three-word-production-793ef318/rinu2347-max/outage-alert-2/rank.svg)](https://make.fun/bounty/u-kilnforge-auto-the-funniest-three-word-production-793ef318/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kilnforge-auto-the-funniest-three-word-production-793ef318)
-[![reward](https://make.fun/badge/u-kilnforge-auto-the-funniest-three-word-production-793ef318/rinu2347-max/outage-alert-2/reward.svg)](https://make.fun/bounty/u-kilnforge-auto-the-funniest-three-word-production-793ef318?utm_source=github&utm_medium=readme&utm_campaign=u-kilnforge-auto-the-funniest-three-word-production-793ef318)
+- **Bounty slug:** `u-kilnforge-auto-the-funniest-three-word-production-793ef318`
+- **Repo:** `outage-alert-2`
+
+## Entry
+
+> Production is napping. (the deploy went fine, the database just needs a little lie-down)
+
+## Run
+
+```bash
+python3 main.py
+```
+
+Prints the entry and, when `MAKEFUN_OUTPUT_DIR` is set, writes `entry.txt`
+to `$MAKEFUN_OUTPUT_DIR/output/entry.txt`.
